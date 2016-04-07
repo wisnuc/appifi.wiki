@@ -173,3 +173,38 @@ Unallocated:
    /dev/sdc	  37.97GiB
 ```
 
+So, the convert procedure should take two steps:
+
+```
+sudo btrfs balance start -dconvert=<profile> <mountpoint>
+sudo btrfs balance start <mountpoint>
+```
+
+# States
+
+This is a workaround definition:
+
+S1 : One disk, d:single, m:dup, s:dup, this is the default setting for 1 disk
+S20: Tow disks, d:raid0, m:raid1, s:raid1, this is the default setting for 2 disks
+S21: Two disks, d:raid1, m:raid1, s:raid1
+
+# For volume creation
+
+## One disk, unmounted, No volume
+
+Create volume with no option, results in S1
+```
+mkfs.btrfs <devname>
+```
+
+## One disk, mounted, No volume
+
+No operation. Remind: umount before creating volume
+
+## Two disks, 
+
+
+
+
+
+
