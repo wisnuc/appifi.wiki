@@ -46,3 +46,27 @@ Devices:
    ID        SIZE  PATH
     1    40.00GiB  /dev/sdb
 ```
+
+and for 2 drivers, raid0 for data and raid1 for metadata/system.
+```
+sudo mkfs.btrfs /dev/sdb /dev/sdc -f
+btrfs-progs v4.4
+See http://btrfs.wiki.kernel.org for more information.
+
+Label:              (null)
+UUID:               f8ac9f67-efe2-4a50-9cac-14f34c8f883d
+Node size:          16384
+Sector size:        4096
+Filesystem size:    80.00GiB
+Block group profiles:
+  Data:             RAID0             2.01GiB
+  Metadata:         RAID1             1.01GiB
+  System:           RAID1            12.00MiB
+SSD detected:       no
+Incompat features:  extref, skinny-metadata
+Number of devices:  2
+Devices:
+   ID        SIZE  PATH
+    1    40.00GiB  /dev/sdb
+    2    40.00GiB  /dev/sdc
+```
