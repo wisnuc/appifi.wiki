@@ -82,7 +82,7 @@ The profile can be changed by `btrfs balance` command with `convert filter`, but
 ```
 xenial@xenial:~$ sudo mkfs.btrfs -f /dev/sdb /dev/sdc 
 xenial@xenial:~$ sudo mount /dev/sdb mnt
-xenial@xenial:~$ sudo sudo btrfs fi usage mnt  
+xenial@xenial:~$ sudo btrfs fi usage mnt  
 Overall:
     Device size:		  80.00GiB
     Device allocated:		   4.02GiB
@@ -111,7 +111,7 @@ Unallocated:
    /dev/sdc	  37.99GiB
 xenial@xenial:~$ sudo btrfs balance start -dconvert=raid1 mnt
 Done, had to relocate 1 out of 3 chunks
-xenial@xenial:~$ sudo sudo btrfs fi usage mnt
+xenial@xenial:~$ sudo btrfs fi usage mnt
 Overall:
     Device size:		  80.00GiB
     Device allocated:		   6.02GiB
@@ -144,7 +144,7 @@ Unallocated:
    /dev/sdc	  36.99GiB
 xenial@xenial:~$ sudo btrfs balance start mnt
 Done, had to relocate 4 out of 4 chunks
-xenial@xenial:~$ sudo sudo btrfs fi usage mnt
+xenial@xenial:~$ sudo btrfs fi usage mnt
 Overall:
     Device size:		  80.00GiB
     Device allocated:		   4.06GiB
