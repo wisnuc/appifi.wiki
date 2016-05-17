@@ -1,4 +1,5 @@
 ```
+# container/create
 > 2016/05/17 16:58:24.864417  length=1557 from=0 to=1556
 POST /v1.23/containers/create HTTP/1.1\r
 Host: 127.0.0.1:1234\r
@@ -8,6 +9,7 @@ Content-Type: application/json\r
 Accept-Encoding: gzip\r
 \r
 {"Hostname":"","Domainname":"","User":"","AttachStdin":false,"AttachStdout":false,"AttachStderr":false,"Tty":false,"OpenStdin":false,"StdinOnce":false,"Env":[],"Cmd":null,"Image":"busybox:latest","Volumes":{},"WorkingDir":"","Entrypoint":null,"OnBuild":null,"Labels":{},"HostConfig":{"Binds":null,"ContainerIDFile":"","LogConfig":{"Type":"","Config":{}},"NetworkMode":"default","PortBindings":{},"RestartPolicy":{"Name":"no","MaximumRetryCount":0},"AutoRemove":false,"VolumeDriver":"","VolumesFrom":null,"CapAdd":null,"CapDrop":null,"Dns":[],"DnsOptions":[],"DnsSearch":[],"ExtraHosts":null,"GroupAdd":null,"IpcMode":"","Cgroup":"","Links":null,"OomScoreAdj":0,"PidMode":"","Privileged":false,"PublishAllPorts":false,"ReadonlyRootfs":false,"SecurityOpt":null,"StorageOpt":null,"UTSMode":"","UsernsMode":"","ShmSize":0,"ConsoleSize":[0,0],"Isolation":"","CpuShares":0,"Memory":0,"CgroupParent":"","BlkioWeight":0,"BlkioWeightDevice":null,"BlkioDeviceReadBps":null,"BlkioDeviceWriteBps":null,"BlkioDeviceReadIOps":null,"BlkioDeviceWriteIOps":null,"CpuPeriod":0,"CpuQuota":0,"CpusetCpus":"","CpusetMems":"","Devices":[],"DiskQuota":0,"KernelMemory":0,"MemoryReservation":0,"MemorySwap":0,"MemorySwappiness":-1,"OomKillDisable":false,"PidsLimit":0,"Ulimits":null,"CpuCount":0,"CpuPercent":0,"BlkioIOps":0,"BlkioBps":0,"SandboxSize":0},"NetworkingConfig":{"EndpointsConfig":{}}}
+
 < 2016/05/17 16:58:24.890653  length=218 from=0 to=217
 HTTP/1.1 404 Not Found\r
 Content-Type: text/plain; charset=utf-8\r
@@ -17,6 +19,8 @@ Date: Tue, 17 May 2016 08:58:24 GMT\r
 Content-Length: 30\r
 \r
 No such image: busybox:latest
+
+# /info
 > 2016/05/17 16:58:24.892452  length=115 from=1557 to=1671
 GET /v1.23/info HTTP/1.1\r
 Host: 127.0.0.1:1234\r
@@ -31,6 +35,8 @@ Date: Tue, 17 May 2016 08:58:24 GMT\r
 Content-Length: 1379\r
 \r
 {"ID":"V4YL:7XV2:FEGQ:YQ4B:JHBA:SEO7:Y5F2:LOLT:4SJY:EVJ7:YTH7:HHYA","Containers":6,"ContainersRunning":3,"ContainersPaused":0,"ContainersStopped":3,"Images":7,"Driver":"btrfs","DriverStatus":[["Build Version","Btrfs v4.4"],["Library Version","101"]],"SystemStatus":null,"Plugins":{"Volume":["local"],"Network":["host","bridge","null"],"Authorization":null},"MemoryLimit":true,"SwapLimit":false,"KernelMemory":true,"CpuCfsPeriod":true,"CpuCfsQuota":true,"CPUShares":true,"CPUSet":true,"IPv4Forwarding":true,"BridgeNfIptables":true,"BridgeNfIp6tables":true,"Debug":false,"NFd":22,"OomKillDisable":true,"NGoroutines":52,"SystemTime":"2016-05-17T16:58:24.896502192+08:00","ExecutionDriver":"","LoggingDriver":"json-file","CgroupDriver":"cgroupfs","NEventsListener":1,"KernelVersion":"4.4.0-22-generic","OperatingSystem":"Ubuntu 16.04 LTS","OSType":"linux","Architecture":"x86_64","IndexServerAddress":"https://index.docker.io/v1/","RegistryConfig":{"InsecureRegistryCIDRs":["127.0.0.0/8"],"IndexConfigs":{"docker.io":{"Name":"docker.io","Mirrors":null,"Secure":true,"Official":true}},"Mirrors":null},"NCPU":4,"MemTotal":2097278976,"DockerRootDir":"/run/wisnuc/volumes/da2ba49b-1d16-4f6e-8005-bfaedd110814/graph","HttpProxy":"","HttpsProxy":"","NoProxy":"","Name":"xenialfinal","Labels":null,"ExperimentalBuild":false,"ServerVersion":"1.11.1","ClusterStore":"","ClusterAdvertise":""}
+
+# /images/create
 > 2016/05/17 16:58:24.902186  length=222 from=1672 to=1893
 POST /v1.23/images/create?fromImage=busybox&tag=latest HTTP/1.1\r
 Host: 127.0.0.1:1234\r
@@ -352,6 +358,8 @@ ae\r
 \r
 0\r
 \r
+
+# /containers/create
 > 2016/05/17 16:58:55.019527  length=1557 from=1894 to=3450
 POST /v1.23/containers/create HTTP/1.1\r
 Host: 127.0.0.1:1234\r
@@ -369,6 +377,8 @@ Date: Tue, 17 May 2016 08:58:55 GMT\r
 Content-Length: 90\r
 \r
 {"Id":"8790baa91502aa4ee46079886ed5c74d116c08cc009c815f2f2b7f130cf0c72b","Warnings":null}
+
+# containers/start
 > 2016/05/17 16:58:55.049089  length=238 from=3451 to=3688
 POST /v1.23/containers/8790baa91502aa4ee46079886ed5c74d116c08cc009c815f2f2b7f130cf0c72b/start HTTP/1.1\r
 Host: 127.0.0.1:1234\r
