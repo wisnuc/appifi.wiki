@@ -36,3 +36,11 @@ Appifi提供JSON格式的Docker配置文件；涵盖单镜像应用和多镜像�
 }
 ```
 
+# Installation State (Single Component Application)
+
+Not Installed (include partly installed), Installing, Installed, (Broken? what's the difference from partly installed), Update Available (???) 
+
+1. Image exists (???)
+2. Corresponding Container exists, with label : appifi_${namespace}_${name} as identifier
+
+
