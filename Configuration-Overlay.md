@@ -14,3 +14,25 @@ Appifi提供JSON格式的Docker配置文件；涵盖单镜像应用和多镜像�
 
 组的启动顺序如何解决？能否直接使用Compose逻辑？
 
+# Definition (Draft)
+
+(js object, not json)
+```
+{
+  appname: 'owncloud',
+  components: [
+    {
+      name: 'owncloud',
+      namespace: 'library',
+      imageLink: 'xxxxx', if not started http, local; otherwise, remote
+      tag: 'latest', probably
+      repo: {
+        
+      },
+      configOverlay: (true or false, if true, deep merge with default)
+      config
+    },
+  ]
+}
+```
+
