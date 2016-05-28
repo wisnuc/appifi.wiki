@@ -43,4 +43,9 @@ Not Installed (include partly installed), Installing, Installed, (Broken? what's
 1. Image exists (???)
 2. Corresponding Container exists, with label : appifi_${namespace}_${name} as identifier
 
+# container label
 
+```
+key: appifi-metadata-appname
+value: 
+```
