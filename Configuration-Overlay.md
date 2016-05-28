@@ -46,6 +46,6 @@ Not Installed (include partly installed), Installing, Installed, (Broken? what's
 # container label
 
 ```
-key: appifi-metadata-appname
-value: 
+key: appifi-signature
+value: json string
 ```
